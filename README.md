@@ -20,15 +20,15 @@ By the end of the exercise, you should be able to:
 
 This repository is used to practice the Git/GitHub workflow above. The program in `app.py` displays a developer profile with personal and academic information as part of the coding exercise.
 
-## Developer Profile
+## Student Developer Profile
 
-`app.py` prints a developer profile with the following information:
+- **Name:** Kwaku Asare
+- **Technology Interest:** Artificial Intelligence
+- **Senior Project Skill Goal:** Full-Stack Web Development
 
-- Name
-- Major
-- Minor
-- Technology interest
-- Skill goal for Senior Project
+## Development Workflow
+
+Branch → Code → Commit → Push → Pull Request → Review → Merge
 
 ## Requirements
 
